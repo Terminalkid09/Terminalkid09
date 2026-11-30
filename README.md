@@ -51,22 +51,22 @@ code and build output excluded):
 ```mermaid
 pie showData
     title Source lines by language
-    "Python" : 357778
+    "Python" : 368513
     "C++" : 46949
-    "TypeScript" : 41550
-    "Java" : 11097
-    "Other (JS, Shell, PowerShell, C, ASM, C#, SQL)" : 10366
-    "Go" : 4018
+    "TypeScript" : 42260
+    "Other (JS, Shell, PowerShell, C, ASM, C#, SQL)" : 15914
+    "Go" : 14965
+    "Java" : 11817
 ```
 
 | Language | Lines | Share | Share of all source lines |
 |---|---:|---:|---|
-| **Python** | 357,778 | 75.8% | `███████████████░░░░░` |
-| **C++ / headers** | 46,949 | 10.0% | `██░░░░░░░░░░░░░░░░░░` |
-| **TypeScript** | 41,550 | 8.8% | `██░░░░░░░░░░░░░░░░░░` |
-| **Java** | 11,097 | 2.4% | `▏░░░░░░░░░░░░░░░░░░░` |
-| **Other** (JS, Shell, PowerShell, C, ASM, C#, SQL) | 10,366 | 2.2% | `▏░░░░░░░░░░░░░░░░░░░` |
-| **Go** | 4,018 | 0.9% | `▏░░░░░░░░░░░░░░░░░░░` |
+| **Python** | 368,513 | 73.6% | `███████████████░░░░░` |
+| **C++ / headers** | 46,949 | 9.4% | `██░░░░░░░░░░░░░░░░░░` |
+| **TypeScript** | 42,260 | 8.4% | `██░░░░░░░░░░░░░░░░░░` |
+| **Other** (JS, Shell, PowerShell, C, ASM, C#, SQL) | 15,914 | 3.2% | `█░░░░░░░░░░░░░░░░░░░` |
+| **Go** | 14,965 | 3.0% | `█░░░░░░░░░░░░░░░░░░░` |
+| **Java** | 11,817 | 2.4% | `▏░░░░░░░░░░░░░░░░░░░` |
 
 One bar is a 20-cell scale: the small ones are small on purpose. That is the honest
 picture — Python is where most of the work happens (platform backends, automation
@@ -74,8 +74,8 @@ and the test suites), TypeScript is the desktop and dashboard layer, C++ is the
 native side (beacons, injection, syscalls).
 
 The figures include test suites, which are a large part of the work here; excluding
-test files the split is Python 69%, TypeScript 11.5%, C++ 13.2%, Java 2.5%, Go 0.9%.
-Measured over the tracked source of every repository above, on 2026-11-23.
+test files the split is Python 67%, TypeScript 11%, C++ 12.4%, Java 2.5%, Go 3%.
+Measured over the tracked source of every repository above, on 2026-11-30.
 <!-- stats:end -->
 
 ---
