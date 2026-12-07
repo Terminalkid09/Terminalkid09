@@ -51,9 +51,9 @@ code and build output excluded):
 ```mermaid
 pie showData
     title Source lines by language
-    "Python" : 368513
+    "Python" : 368855
     "C++" : 46949
-    "TypeScript" : 42260
+    "TypeScript" : 42447
     "Other (JS, Shell, PowerShell, C, ASM, C#, SQL)" : 15914
     "Go" : 14965
     "Java" : 11817
@@ -61,9 +61,9 @@ pie showData
 
 | Language | Lines | Share | Share of all source lines |
 |---|---:|---:|---|
-| **Python** | 368,513 | 73.6% | `███████████████░░░░░` |
+| **Python** | 368,855 | 73.6% | `███████████████░░░░░` |
 | **C++ / headers** | 46,949 | 9.4% | `██░░░░░░░░░░░░░░░░░░` |
-| **TypeScript** | 42,260 | 8.4% | `██░░░░░░░░░░░░░░░░░░` |
+| **TypeScript** | 42,447 | 8.5% | `██░░░░░░░░░░░░░░░░░░` |
 | **Other** (JS, Shell, PowerShell, C, ASM, C#, SQL) | 15,914 | 3.2% | `█░░░░░░░░░░░░░░░░░░░` |
 | **Go** | 14,965 | 3.0% | `█░░░░░░░░░░░░░░░░░░░` |
 | **Java** | 11,817 | 2.4% | `▏░░░░░░░░░░░░░░░░░░░` |
@@ -75,7 +75,7 @@ native side (beacons, injection, syscalls).
 
 The figures include test suites, which are a large part of the work here; excluding
 test files the split is Python 67%, TypeScript 11%, C++ 12.4%, Java 2.5%, Go 3%.
-Measured over the tracked source of every repository above, on 2026-11-30.
+Measured over the tracked source of every repository above, on 2026-12-07.
 <!-- stats:end -->
 
 ---
