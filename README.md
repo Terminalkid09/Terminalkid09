@@ -75,7 +75,7 @@ native side (beacons, injection, syscalls).
 
 The figures include test suites, which are a large part of the work here; excluding
 test files the split is Python 67%, TypeScript 11%, C++ 12.4%, Java 2.5%, Go 3%.
-Measured over the tracked source of every repository above, on 2026-12-07.
+Measured over the tracked source of every repository above, on 2026-12-14.
 <!-- stats:end -->
 
 ---
